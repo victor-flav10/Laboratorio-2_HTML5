@@ -1,5 +1,6 @@
 # Laboratorio-2_HTML5
-Este repositorio contiene la solución completa del Laboratorio #2. El objetivo principal es practicar la configuración de metadatos, la maquetación semántica con HTML5, la construcción de tablas de datos y la aplicación de reglas de estilo independientes mediante CSS3.
+En este repositorio estaré documentando la realización del Laboratorio #2. 
+Como objetivo principal el laboratorio nos va a enseñar  o hacer practicar la configuración de metadatos, la maquetación semántica con HTML5, la construcción de tablas de datos y la aplicación de reglas de estilo independientes mediante CSS3.
 
 
 ### 📄 Documentos HTML
@@ -26,7 +27,7 @@ Este repositorio contiene la solución completa del Laboratorio #2. El objetivo 
 
 ---
 
-### 🎨 Hojas de Estilos CSS
+###  Hojas de Estilos CSS
 
 * **`estilosTabla.css`**  
   * **Propósito:** Hoja de estilo dedicada al formato de tablas.  
@@ -38,7 +39,7 @@ Este repositorio contiene la solución completa del Laboratorio #2. El objetivo 
 
 ---
 
-## 💡 Conceptos Técnicos y Tecnologías Aplicadas
+##  Conceptos Técnicos y Tecnologías Aplicadas
 
 * **Metadatos y Cabecera HTML5:** Control de escala (`viewport`), codificación UTF-8 e indexación.
 * **Estructura Semántica:** Uso adecuado de etiquetas contenedoras para mejorar la accesibilidad y el SEO.
